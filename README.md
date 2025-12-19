@@ -1,5 +1,5 @@
 
-````md
+ 
 # Workshop SQL – Manipulation de Données (MySQL)
 
 ## Objectif du Workshop
@@ -57,12 +57,19 @@ INSERT INTO formations (nom_formation, date_debut, date_fin) VALUES
 ('JavaScript DOM', '2025-12-23', '2025-12-27');
 
 INSERT INTO participant_formation VALUES
-(1,1),(2,1),(5,1),(6,1),(9,1),
-(3,2),(4,2),(7,2),(8,2);
+(1,1),
+(2,1),
+(5,1),
+(6,1),
+(9,1),
+(3,2),
+(4,2),
+(7,2),
+(8,2);
 ```
 
 ---
-```` 
+
 ## Étape 2 – ERD de la base de données
 
 Voici le diagramme ERD représentant la structure de la base :
@@ -104,5 +111,3 @@ Voici le diagramme ERD représentant la structure de la base :
 * Utiliser uniquement des requêtes SQL
 * Utiliser : WHERE, JOIN, COUNT, AVG, MIN, MAX, GROUP BY, HAVING, ORDER BY, LIMIT..
 
- 
-```
